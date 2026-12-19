@@ -1,0 +1,488 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		11BAD50A7178FA67490D729B /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0E71521A15565079EC45C0FB /* UIKit.framework */; };
+		11C54CBACD35F1556B58F89C /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 21736CD9EABE81E9EDA6AF7A /* Metal.framework */; };
+		31436EDF2737265B72E826AF /* assets in Resources */ = {isa = PBXBuildFile; fileRef = 912692CE67BAEBB2241442C3 /* assets */; };
+		418494519A128B73F82DFFCA /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CBB782A507C2A56B614289DD /* Security.framework */; };
+		76408591A26F32AA062EE257 /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0AA25EF969CC95FB95201F82 /* QuartzCore.framework */; };
+		7A14F6691A6979072C0209AE /* main.mm in Sources */ = {isa = PBXBuildFile; fileRef = 90B887BF7462C2F7DE28669F /* main.mm */; };
+		86A84AC1AF76BD50A733C872 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3477DB3F582B0AAD4D3E89F8 /* CoreGraphics.framework */; };
+		A0951EC668F428AD366A646C /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = EEB3CA5AF206009AB3537F12 /* LaunchScreen.storyboard */; };
+		C4DD21821DC67F2BF1AE6013 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5FBA0677D5722EC6F0CA849C /* WebKit.framework */; };
+		C9ADE83452B806798F0700B0 /* MetalKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B83E1D8D4756F5F740C928D8 /* MetalKit.framework */; };
+		DE8738DD0469FB477B4FB1BD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB9D3AC3D13FEE61F2FF4B73 /* Assets.xcassets */; };
+		E3D5E1AF9C5BFB4980B5BB2B /* libapp.a in Frameworks */ = {isa = PBXBuildFile; fileRef = D292F03D932DC3665F5B2B34 /* libapp.a */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		010BB3AC3FA598F2493847C6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		06A5FBAE6CB29CF0A5271CC4 /* ios_session.rs */ = {isa = PBXFileReference; path = ios_session.rs; sourceTree = "<group>"; };
+		0AA25EF969CC95FB95201F82 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+		0E71521A15565079EC45C0FB /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		0EC038E6A266BFA8A57E80D9 /* dsp.rs */ = {isa = PBXFileReference; path = dsp.rs; sourceTree = "<group>"; };
+		21736CD9EABE81E9EDA6AF7A /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
+		3477DB3F582B0AAD4D3E89F8 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		49E58E17AA381BA6455AA7CD /* lib.rs */ = {isa = PBXFileReference; path = lib.rs; sourceTree = "<group>"; };
+		5FBA0677D5722EC6F0CA849C /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
+		69E02FE935CD88A1169320EF /* capture.rs */ = {isa = PBXFileReference; path = capture.rs; sourceTree = "<group>"; };
+		708F4254A84D0727ADF14884 /* onset.rs */ = {isa = PBXFileReference; path = onset.rs; sourceTree = "<group>"; };
+		71194C1AA81EF809EB787B66 /* chord.rs */ = {isa = PBXFileReference; path = chord.rs; sourceTree = "<group>"; };
+		788034A68205F70981E418C9 /* state.rs */ = {isa = PBXFileReference; path = state.rs; sourceTree = "<group>"; };
+		7BC385C8A478F0F91DBBEBF4 /* main.rs */ = {isa = PBXFileReference; path = main.rs; sourceTree = "<group>"; };
+		81AF08EE885BDD5DDD2A8D53 /* synth.rs */ = {isa = PBXFileReference; path = synth.rs; sourceTree = "<group>"; };
+		90B887BF7462C2F7DE28669F /* main.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = main.mm; sourceTree = "<group>"; };
+		911EF2C60566EA75481C1048 /* pitch.rs */ = {isa = PBXFileReference; path = pitch.rs; sourceTree = "<group>"; };
+		912692CE67BAEBB2241442C3 /* assets */ = {isa = PBXFileReference; lastKnownFileType = folder; path = assets; sourceTree = SOURCE_ROOT; };
+		B54D3B15BC496DEF7A425DE9 /* cmj-piano_iOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "cmj-piano_iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B83E1D8D4756F5F740C928D8 /* MetalKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MetalKit.framework; path = System/Library/Frameworks/MetalKit.framework; sourceTree = SDKROOT; };
+		B9DDEC02AC246E67E31A0545 /* bindings.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = bindings.h; sourceTree = "<group>"; };
+		BB9D3AC3D13FEE61F2FF4B73 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C6357FDEC419AF05ADE71603 /* mod.rs */ = {isa = PBXFileReference; path = mod.rs; sourceTree = "<group>"; };
+		C841613A58DD3FBFFB1C1A3A /* cmj-piano_iOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "cmj-piano_iOS.entitlements"; sourceTree = "<group>"; };
+		CBB782A507C2A56B614289DD /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		D292F03D932DC3665F5B2B34 /* libapp.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = libapp.a; sourceTree = "<group>"; };
+		E429B1AF6C4B7341CF2FE653 /* commands.rs */ = {isa = PBXFileReference; path = commands.rs; sourceTree = "<group>"; };
+		EEB3CA5AF206009AB3537F12 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		ED21E821511D10292252F2C8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E3D5E1AF9C5BFB4980B5BB2B /* libapp.a in Frameworks */,
+				86A84AC1AF76BD50A733C872 /* CoreGraphics.framework in Frameworks */,
+				11C54CBACD35F1556B58F89C /* Metal.framework in Frameworks */,
+				C9ADE83452B806798F0700B0 /* MetalKit.framework in Frameworks */,
+				76408591A26F32AA062EE257 /* QuartzCore.framework in Frameworks */,
+				418494519A128B73F82DFFCA /* Security.framework in Frameworks */,
+				11BAD50A7178FA67490D729B /* UIKit.framework in Frameworks */,
+				C4DD21821DC67F2BF1AE6013 /* WebKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		026CFCC1957433710208FFCE /* bindings */ = {
+			isa = PBXGroup;
+			children = (
+				B9DDEC02AC246E67E31A0545 /* bindings.h */,
+			);
+			path = bindings;
+			sourceTree = "<group>";
+		};
+		4A629A830A632EA568696E4B = {
+			isa = PBXGroup;
+			children = (
+				912692CE67BAEBB2241442C3 /* assets */,
+				BB9D3AC3D13FEE61F2FF4B73 /* Assets.xcassets */,
+				EEB3CA5AF206009AB3537F12 /* LaunchScreen.storyboard */,
+				F02118D37160CF457E8C8E1F /* cmj-piano_iOS */,
+				DC891154687178F6482DDD98 /* Externals */,
+				E2B1C5CDB4971403980A59E2 /* Sources */,
+				5E873C58A0D7F70A6370ECB4 /* src */,
+				7B8E432DC805A0E1EAAA6CE0 /* Frameworks */,
+				A20B895F318458320B088ADB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4BB452F503ABB9990C317A59 /* cmj-piano */ = {
+			isa = PBXGroup;
+			children = (
+				90B887BF7462C2F7DE28669F /* main.mm */,
+				026CFCC1957433710208FFCE /* bindings */,
+			);
+			path = "cmj-piano";
+			sourceTree = "<group>";
+		};
+		5E873C58A0D7F70A6370ECB4 /* src */ = {
+			isa = PBXGroup;
+			children = (
+				E429B1AF6C4B7341CF2FE653 /* commands.rs */,
+				49E58E17AA381BA6455AA7CD /* lib.rs */,
+				7BC385C8A478F0F91DBBEBF4 /* main.rs */,
+				788034A68205F70981E418C9 /* state.rs */,
+				A8124DFD532D5CDDBB8AFD12 /* audio */,
+			);
+			name = src;
+			path = ../../src;
+			sourceTree = "<group>";
+		};
+		7B8E432DC805A0E1EAAA6CE0 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3477DB3F582B0AAD4D3E89F8 /* CoreGraphics.framework */,
+				D292F03D932DC3665F5B2B34 /* libapp.a */,
+				21736CD9EABE81E9EDA6AF7A /* Metal.framework */,
+				B83E1D8D4756F5F740C928D8 /* MetalKit.framework */,
+				0AA25EF969CC95FB95201F82 /* QuartzCore.framework */,
+				CBB782A507C2A56B614289DD /* Security.framework */,
+				0E71521A15565079EC45C0FB /* UIKit.framework */,
+				5FBA0677D5722EC6F0CA849C /* WebKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A20B895F318458320B088ADB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B54D3B15BC496DEF7A425DE9 /* cmj-piano_iOS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A8124DFD532D5CDDBB8AFD12 /* audio */ = {
+			isa = PBXGroup;
+			children = (
+				69E02FE935CD88A1169320EF /* capture.rs */,
+				71194C1AA81EF809EB787B66 /* chord.rs */,
+				0EC038E6A266BFA8A57E80D9 /* dsp.rs */,
+				06A5FBAE6CB29CF0A5271CC4 /* ios_session.rs */,
+				C6357FDEC419AF05ADE71603 /* mod.rs */,
+				708F4254A84D0727ADF14884 /* onset.rs */,
+				911EF2C60566EA75481C1048 /* pitch.rs */,
+				81AF08EE885BDD5DDD2A8D53 /* synth.rs */,
+			);
+			path = audio;
+			sourceTree = "<group>";
+		};
+		DC891154687178F6482DDD98 /* Externals */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Externals;
+			sourceTree = "<group>";
+		};
+		E2B1C5CDB4971403980A59E2 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				4BB452F503ABB9990C317A59 /* cmj-piano */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		F02118D37160CF457E8C8E1F /* cmj-piano_iOS */ = {
+			isa = PBXGroup;
+			children = (
+				C841613A58DD3FBFFB1C1A3A /* cmj-piano_iOS.entitlements */,
+				010BB3AC3FA598F2493847C6 /* Info.plist */,
+			);
+			path = "cmj-piano_iOS";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4F7B77BE2A9E8D3A744C65D1 /* cmj-piano_iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB4E268926BE7E5C7A618153 /* Build configuration list for PBXNativeTarget "cmj-piano_iOS" */;
+			buildPhases = (
+				9F47EF34AF98C2C36CAFC56B /* Build Rust Code */,
+				272BA482433CEFE7D2EC7088 /* Sources */,
+				DAA98BC4DC9E85529E9BC27B /* Resources */,
+				ED21E821511D10292252F2C8 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "cmj-piano_iOS";
+			packageProductDependencies = (
+			);
+			productName = "cmj-piano_iOS";
+			productReference = B54D3B15BC496DEF7A425DE9 /* cmj-piano_iOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		22726BC2A3A0A51FEA605235 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = B5508E5C49F6EC1BDF5F3FD6 /* Build configuration list for PBXProject "cmj-piano" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 4A629A830A632EA568696E4B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A20B895F318458320B088ADB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4F7B77BE2A9E8D3A744C65D1 /* cmj-piano_iOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DAA98BC4DC9E85529E9BC27B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DE8738DD0469FB477B4FB1BD /* Assets.xcassets in Resources */,
+				A0951EC668F428AD366A646C /* LaunchScreen.storyboard in Resources */,
+				31436EDF2737265B72E826AF /* assets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		9F47EF34AF98C2C36CAFC56B /* Build Rust Code */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Build Rust Code";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(SRCROOT)/Externals/x86_64/${CONFIGURATION}/libapp.a",
+				"$(SRCROOT)/Externals/arm64/${CONFIGURATION}/libapp.a",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "npm run -- tauri ios xcode-script -v --platform \"${PLATFORM_DISPLAY_NAME:?}\" --sdk-root \"${SDKROOT:?}\" --framework-search-paths \"${FRAMEWORK_SEARCH_PATHS:?}\" --header-search-paths \"${HEADER_SEARCH_PATHS:?}\" --gcc-preprocessor-definitions \"${GCC_PREPROCESSOR_DEFINITIONS:-}\" --configuration \"${CONFIGURATION:?}\" ${ARCHS:?}\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		272BA482433CEFE7D2EC7088 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7A14F6691A6979072C0209AE /* main.mm in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		31C77F70026D043E2E3BCC29 /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = debug;
+		};
+		9C00EDB6FC66BB46EE59908C /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ARCHS = (
+					arm64,
+				);
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "cmj-piano_iOS/cmj-piano_iOS.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_BITCODE = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = x86_64;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\".\"",
+				);
+				INFOPLIST_FILE = "cmj-piano_iOS/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"LIBRARY_SEARCH_PATHS[arch=arm64]" = "$(inherited) $(PROJECT_DIR)/Externals/arm64/$(CONFIGURATION) $(SDKROOT)/usr/lib/swift $(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/$(PLATFORM_NAME) $(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-5.0/$(PLATFORM_NAME)";
+				"LIBRARY_SEARCH_PATHS[arch=x86_64]" = "$(inherited) $(PROJECT_DIR)/Externals/x86_64/$(CONFIGURATION) $(SDKROOT)/usr/lib/swift $(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/$(PLATFORM_NAME) $(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-5.0/$(PLATFORM_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.cmjcode.piano;
+				PRODUCT_NAME = "CMJ-Piano";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALID_ARCHS = arm64;
+			};
+			name = debug;
+		};
+		A7DDE11EE1F555F81F5F5392 /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ARCHS = (
+					arm64,
+				);
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "cmj-piano_iOS/cmj-piano_iOS.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_BITCODE = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = x86_64;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\".\"",
+				);
+				INFOPLIST_FILE = "cmj-piano_iOS/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"LIBRARY_SEARCH_PATHS[arch=arm64]" = "$(inherited) $(PROJECT_DIR)/Externals/arm64/$(CONFIGURATION) $(SDKROOT)/usr/lib/swift $(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/$(PLATFORM_NAME) $(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-5.0/$(PLATFORM_NAME)";
+				"LIBRARY_SEARCH_PATHS[arch=x86_64]" = "$(inherited) $(PROJECT_DIR)/Externals/x86_64/$(CONFIGURATION) $(SDKROOT)/usr/lib/swift $(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/$(PLATFORM_NAME) $(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-5.0/$(PLATFORM_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.cmjcode.piano;
+				PRODUCT_NAME = "CMJ-Piano";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALID_ARCHS = arm64;
+			};
+			name = release;
+		};
+		BB7BCA5D3586D4C5C33B125E /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B5508E5C49F6EC1BDF5F3FD6 /* Build configuration list for PBXProject "cmj-piano" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				31C77F70026D043E2E3BCC29 /* debug */,
+				BB7BCA5D3586D4C5C33B125E /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = debug;
+		};
+		BB4E268926BE7E5C7A618153 /* Build configuration list for PBXNativeTarget "cmj-piano_iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C00EDB6FC66BB46EE59908C /* debug */,
+				A7DDE11EE1F555F81F5F5392 /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 22726BC2A3A0A51FEA605235 /* Project object */;
+}

@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+release/
+src-tauri/target/
+
+# Secrets & local environment
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+
+# Signing Android (upload key Google Play)
+.android-signing/
